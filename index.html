@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content:space-evenly;
+  background: #fff;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #444;
+  font-size: 18px;
+  position: relative;
+  padding-bottom: 5px;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.navbar a:hover {
+  color: #ff7a00;
+}
+
+/* Active tab (Home / Services when clicked) */
+.navbar a.active {
+  color: #ff7a00;
+}
+
+/* Underline */
+.navbar a.active::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  background: #ff7a00;
+  left: 0;
+  bottom: 0;
+  border-radius: 2px;
+}
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VanshPortfolio</title>
+</head>
+<body>
+   
+   <nav class="navbar">
+      <h3>Vansh</h3>
+  <ul>
+    <li><a href="#home" class="nav-link active">Home</a></li>
+    <li><a href="#services" class="nav-link">Services</a></li>
+    <li><a href="#skills" class="nav-link">Skills</a></li>
+    <li><a href="#projects" class="nav-link">Projects</a></li>
+    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+<div class="contact-btn">
+    Contact Me
+</div>
+
+    
+  </nav>
+ 
+
+  
+<section class="hero">
+    <div class="hero-text">
+        <h1>Hello! I Am <span>Vansh</span></h1>
+        <p>Aspiring web developer skilled in HTML, CSS, and basic JavaScript. Passionate about creating responsive websites and intuitive UI/UX designs. Continuously learning and improving my skills.
+</p>
+
+        <div class="buttons">
+            <button class="btn-primary">See My Work</button>
+            <button class="btn-secondary">Hire Me</button>
+        </div>
+    </div>
+
+    <div class="hero-img">
+        <img src="data:image/webp;base64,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" alt="">
+    </div>
+</section>
+<section class="services">
+    <h4>My Services</h4>
+    <h2>What I Offer</h2>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <div class="service-icon">⚙️</div>
+            <h3>Backend Development</h3>
+            <p>
+                Building secure, scalable APIs using Node.js, ExpressJS,
+                Firebase, and MongoDB.
+            </p>
+            <a href="#">Read More</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">💻</div>
+            <h3>Frontend Development</h3>
+            <p>
+                Creating modern UIs with ReactJS and NextJS
+                for great user experience.
+            </p>
+            <a href="#">Read More</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📱</div>
+            <h3>Performance Optimization</h3>
+            <p>
+                Improving speed, efficiency, and SEO of web apps.
+            </p>
+            <a href="#">Read More</a>
+        </div>
+
+    </div>
+</section>
+<section class="skills">
+    <div class="skills-container">
+
+        <!-- Left Side -->
+        <div class="skills-text">
+            <h4>My Skills</h4>
+            <h2>My Expertise</h2>
+            <p>
+                Frontend Development (HTML, CSS, Basic JavaScript) <br>
+UI/UX Design & User Experience Optimization <br>
+Responsive Web Design & Modern Interface Creation
+
+            </p>
+
+            <button class="cv-btn">Download CV</button>
+        </div>
+
+        <!-- Right Side -->
+        <div class="skills-cards">
+
+            <div class="skill-card">
+                <img src="https://img.icons8.com/?size=100&id=10246&format=png">
+                <div class="progress">
+                    <div class="progress-bar" style="width: 90%;"></div>
+                </div>
+                <h3>HTML</h3>
+            </div>
+
+            <div class="skill-card">
+                <img src="https://img.icons8.com/?size=100&id=10236&format=png">
+                <div class="progress">
+                    <div class="progress-bar" style="width: 85%;"></div>
+                </div>
+                <h3>CSS</h3>
+            </div>
+
+            <div class="skill-card">
+                <img src="https://img.icons8.com/?size=100&id=39854&format=png">
+                <div class="progress">
+                    <div class="progress-bar" style="width: 80%;"></div>
+                </div>
+                <h3>JavaScript</h3>
+            </div>
+
+            <div class="skill-card">
+                <img src="https://img.icons8.com/?size=100&id=53450&format=png">
+                <div class="progress">
+                    <div class="progress-bar" style="width: 75%;"></div>
+                </div>
+                <h3>UI/UX disegn</h3>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section class="projects">
+    <h4>My Work</h4>
+    <h2>Recent Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <img src="https://img.icons8.com/?size=160&id=114424&format=png">
+            <h3>Task Sceduler</h3>
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="https://img.icons8.com/?size=160&id=OWVFgMXyLJ8N&format=png">
+            <h3>Porfolio Webpage</h3>
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="https://img.icons8.com/?size=120&id=jqAdE05kDGDp&format=png">
+            <h3>Quize Game</h3>
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="testimonials">
+    <h4>Testimonials</h4>
+    <h2>What Clients Say</h2>
+
+    <div class="testimonial-card">
+        <div class="quote">“</div>
+
+        <p>
+            Vansh played a key role in developing our AI-based SaaS.
+            From face recognition to deployment, his backend skills were top-notch.
+        </p>
+
+        <div class="profile">
+            <img src="https://img.icons8.com/?size=160&id=x0qTmzjcFRhW&format=png" alt="">
+            <h3>Anshul </h3>
+            <span>HR, xyz ltd.</span>
+        </div>
+    </div>
+</section>
+<section class="contact-section">
+  <div class="contact-title">
+    <p>Get In Touch</p>
+    <h2>Contact Me</h2>
+  </div>
+
+  <div class="contact-container">
+    
+    <!-- LEFT -->
+    <div class="contact-info">
+      <div class="info-box">
+        <div class="info-icon">📍</div>
+        <div class="info-text">
+          <h4>Location</h4>
+          <p>Rudrapur, Uttarakhand</p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <div class="info-icon">✉️</div>
+        <div class="info-text">
+          <h4>Email</h4>
+          <p>vanshvidhon315@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <div class="info-icon">📞</div>
+        <div class="info-text">
+          <h4>Phone</h4>
+          <p>+91 7505551054</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="contact-form">
+      <div class="form-group">
+        <input type="text" placeholder="Your Name">
+      </div>
+      <div class="form-group">
+        <input type="email" placeholder="Your Email">
+      </div>
+      <div class="form-group">
+        <input type="text" placeholder="Subject">
+      </div>
+      <div class="form-group">
+        <textarea placeholder="Your Message"></textarea>
+      </div>
+      <button class="contact-btn">Send Message</button>
+    </div>
+
+  </div>
+<div>
+    <br>
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- LEFT -->
+    <div class="footer-left">
+      <h2>Vansh</h2>
+      <p>Dynamic Full Stack Developer</p>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="footer-right">
+      <ul class="footer-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Skills</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Testimonials</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+
+      <div class="social-icons">
+        <a href="#">🌐</a>
+        <a href="#">💼</a>
+        <a href="#">🐦</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Vansh | All Rights Reserved</p>
+  </div>
+</footer>
+
+<!-- Scroll Button -->
+<div class="scroll-top">↑</div>
+</body>
+</html>
